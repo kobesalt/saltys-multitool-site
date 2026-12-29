@@ -1,0 +1,43 @@
+#title {
+	border-radius: 15px;
+	display: inline-block;
+	padding: 20px;
+	margin: 20px;
+	background-color: lightcyan;
+	text-align: center;
+	font-family: "Times New Roman", serif;
+}
+
+.menu ul {
+	list-style-type: none;
+	padding-left: 0;
+}
+
+.menu {
+	display: inline-block;
+}
+
+#title nav ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	background-color: lightcyan;
+}
+
+#title nav ul li {
+	float: left;
+	text-align: center;
+}
+
+#title nav ul a {
+	display: block;
+	color: black;
+	text-align: center;
+	padding: 10px 10px;
+	text-decoration: none;
+}
+
+#title nav ul a:hover {
+	background-color: lightblue;
+}
